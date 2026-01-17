@@ -1,0 +1,142 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ULTRA PIZZA | Premium Delivery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">ULTRA<span>PIZZA</span></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#order">Order Now</a>
+        </nav>
+        <div class="contact-header">
+            <span>Call us:</span>
+            <a href="tel:+15557778899">+998 99 990-90-90 </a>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>CRAZY DEALS ON <br><span>AUTHENTIC PIZZA</span></h1>
+            <p>Hot, fresh, and delivered to your door in 25 minutes or it's free!</p>
+            <a href="#menu" class="btn-primary">CHECK MENU</a>
+        </div>
+    </section>
+
+    <section id="menu" class="container">
+        <h2 class="section-title">OUR PIZZA SELECTION</h2>
+        
+        <div class="pizza-grid">
+            <div class="pizza-card">
+                <div class="img-box"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600" alt="Margherita"></div>
+                <div class="info">
+                    <h3>Royal Margherita</h3>
+                    <p>Italian basil, fresh buffalo mozzarella, extra virgin olive oil.</p>
+                    <div class="footer-card">
+                        <span class="price">$14.00</span>
+                        <a href="#order" class="buy-btn">Order</a>
+                    </div>
+                </div>
+            </div>
+            <div class="pizza-card">
+                <div class="img-box"><img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=600" alt="Pepperoni"></div>
+                <div class="info">
+                    <h3>Double Pepperoni</h3>
+                    <p>Loads of spicy pepperoni, premium mozzarella, chili oil.</p>
+                    <div class="footer-card">
+                        <span class="price">$16.50</span>
+                        <a href="#order" class="buy-btn">Order</a>
+                    </div>
+                </div>
+            </div>
+            <div class="pizza-card">
+                <div class="img-box"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600" alt="BBQ"></div>
+                <div class="info">
+                    <h3>Smoky BBQ Feast</h3>
+                    <p>Grilled chicken, red onions, smoked bacon, BBQ base.</p>
+                    <div class="footer-card">
+                        <span class="price">$18.00</span>
+                        <a href="#order" class="buy-btn">Order</a>
+                    </div>
+                </div>
+            </div>
+            <div class="pizza-card">
+                <div class="img-box"><img src="https://images.unsplash.com/photo-1593504049359-74330189a345?w=600" alt="Hawaiian"></div>
+                <div class="info">
+                    <h3>Hawaiian Gold</h3>
+                    <p>Sweet pineapple, premium ham, honey glaze, cheese.</p>
+                    <div class="footer-card">
+                        <span class="price">$15.00</span>
+                        <a href="#order" class="buy-btn">Order</a>
+                    </div>
+                </div>
+            </div>
+            <div class="pizza-card">
+                <div class="img-box"><img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=600" alt="Veggie"></div>
+                <div class="info">
+                    <h3>Garden Veggie</h3>
+                    <p>Fresh peppers, mushrooms, olives, spinach, tomatoes.</p>
+                    <div class="footer-card">
+                        <span class="price">$14.00</span>
+                        <a href="#order" class="buy-btn">Order</a>
+                    </div>
+                </div>
+            </div>
+            <div class="pizza-card">
+                <div class="img-box"><img src="./image.png" alt="Seafood"></div>
+                <div class="info">
+                    <h3>Ocean Delight</h3>
+                    <p>Fresh shrimps, mussels, garlic butter, and lemon zest.</p>
+                    <div class="footer-card">
+                        <span class="price">$22.00</span>
+                        <a href="#order" class="buy-btn">Order</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="order-section">
+        <div class="order-form-container">
+            <h2>READY TO ORDER?</h2>
+            <p>Enter your details and our courier will fly to you!</p>
+            <form action="#">
+                <input type="text" placeholder="Full Name" required>
+                <input type="tel" placeholder="Your Phone Number" required>
+                <select required>
+                    <option value="" disabled selected>Select Your Pizza</option>
+                    <option>Royal Margherita</option>
+                    <option>Double Pepperoni</option>
+                    <option>Smoky BBQ Feast</option>
+                    <option>Hawaiian Gold</option>
+                    <option>Garden Veggie</option>
+                    <option>Ocean pizza</option>
+                </select>
+                <input type="text" placeholder="Delivery Address" required>
+                <button type="submit" class="order-submit">SEND ORDER</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="contact" class="map-section">
+        <h2 class="section-title">VISIT US</h2>
+        <div class="map-box">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d191885.502641198!2d69.13928173491956!3d41.28251254425642!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b0cc379e9c3%3A0x4093a4e96313ef4a!2z0KLQsNGI0LrQtdC90YIsINCj0LfQsdC10LrQuNGB0YLQsNC9!5e0!3m2!1sru!2s!4v1700000000000!5m2!1sru!2s" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 ULTRA PIZZA GLOBAL. Premium Quality Standards.</p>
+        <p>Follow us: <a href="#">Instagram</a> | <a href="#">Facebook</a></p>
+    </footer>
+
+</body>
+</html>
